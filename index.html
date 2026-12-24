@@ -280,6 +280,17 @@ h1 em, h2 em, h3 em, .grande em { color:#D9733F; }
 .pe .logo-desc .r, .topo .logo-desc .r { color:var(--barro); }
 .pe-col svg.wa { color:var(--tinta); }
 .pe-col a:hover { border-bottom-color:var(--tinta); }
+
+/* Teste: verde sálvia #A9B899 no lugar do Linden; texto marrom continua legível */
+:root { --linden:#A9B899; }
+
+/* Sobre: fim do cartão de formação alinhado ao fim da foto */
+.sobre > div:first-child { position:relative; display:flex; flex-direction:column; }
+.sobre .retrato { flex:1 0 auto; }
+.sobre-assina { position:absolute; top:100%; left:0; margin-top:14px; }
+.sobre-dir { justify-content:space-between; }
+.sobre-linha { align-items:start; margin-top:auto; }
+@media (max-width:620px) { .sobre-assina { position:static; } }
 </style>
 <meta property="og:title" content="Victor Lage, Psicólogo">
 <meta property="og:description" content="Psicanálise lacaniana, com atendimento online. CRP 04/87455.">
@@ -317,7 +328,7 @@ h1 em, h2 em, h3 em, .grande em { color:#D9733F; }
     <div class="sobre">
       <div>
         <figure class="foto retrato">
-          <img src="img/victor-lage.jpg" alt="Retrato de Victor Lage, sorrindo, de camisa polo azul-marinho" width="800" height="1000" loading="lazy">
+          <img src="img/victor-lage-salvia.jpg" alt="Retrato de Victor Lage, sorrindo, de camisa polo azul-marinho" width="800" height="1000" loading="lazy">
         </figure>
         <p class="sobre-assina"><b>Victor Lage</b> · Psicólogo · CRP 04/87455</p>
       </div>
