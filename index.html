@@ -249,11 +249,42 @@ p { margin:0; }
   .selo i { animation:none; }
   .js-revela .revela { opacity:1; transform:none; transition:none; }
 }
+
+/* ===== Teste de paleta: Froth / Honey / Linden / Persimmon =====
+   Proporção ~60 Froth (fundo) · 20 Honey (faixas e etiquetas) · 10 Linden (cartões de apoio e rodapé) · 10 Persimmon (destaques e botões).
+   Texto em marrom escuro para manter a leitura (nenhuma das quatro cores é escura). */
+:root { --creme:#FFFBF2; --creme-2:#FEE099; --pessego:#FEE099; --barro:#E88D5F; --barro-2:#DB7A4B; --claro:#FEE099; --linden:#CAD182; --tinta:#5A3329; --tinta-2:#47271F; --suave:#7A5A4F; --linha:color-mix(in srgb, #5A3329 15%, transparent); }
+h1 em, h2 em, h3 em, .grande em { color:#D9733F; }
+.marca span:first-child::before, .grande::before, .grande::after, .lado li::before, .passos li::before, .widget-topo b { color:#D9733F; }
+.faixa-creme { background:var(--creme-2); }
+.faixa-creme .chips span { background:var(--creme); border-color:transparent; }
+.faixa-creme .chips span:nth-child(3n+1) { background:var(--linden); }
+.lado { background:var(--creme); }
+.cartao-barro { background:var(--linden); color:var(--tinta); }
+.cartao-barro li { border-top-color:color-mix(in srgb, var(--tinta) 18%, transparent); }
+.cartao-barro .pontos i { background:var(--tinta); } .cartao-barro .pontos i:nth-child(2) { background:color-mix(in srgb, var(--tinta) 55%, transparent); } .cartao-barro .pontos i:nth-child(3) { background:color-mix(in srgb, var(--tinta) 28%, transparent); }
+.btn-barro { background:var(--barro); color:var(--tinta); } .btn-barro .seta { background:var(--creme); color:var(--tinta); }
+.btn-barro:hover, .btn-barro:active { background:var(--barro-2); }
+.btn-tinta .seta { background:var(--barro); color:var(--tinta); }
+.btn-creme .seta { background:var(--barro); color:var(--tinta); }
+.lista details[open] summary .mais { background:var(--barro); border-color:var(--barro); color:var(--tinta); }
+.abre-card { background-color:var(--tinta); }
+.abre-card::before { background:linear-gradient(180deg, rgba(60,32,24,.4) 0%, rgba(60,32,24,0) 26%, rgba(60,32,24,.2) 52%, rgba(60,32,24,.85) 100%), linear-gradient(90deg, rgba(232,141,95,.28), rgba(90,51,41,.1) 55%, rgba(60,32,24,.45)); }
+.selo i { background:var(--creme-2); }
+.menu a.cta:hover { background:var(--creme-2); }
+.pe-card { background:var(--linden); color:var(--tinta); }
+.pe-cta h2 em { color:var(--tinta); font-style:italic; }
+.pe .btn-linha { color:var(--tinta); }
+.pe-cols { border-top-color:color-mix(in srgb, var(--tinta) 20%, transparent); }
+.pe-col h4, .pe-fim { color:color-mix(in srgb, var(--tinta) 70%, transparent); }
+.pe .logo-desc .r, .topo .logo-desc .r { color:var(--barro); }
+.pe-col svg.wa { color:var(--tinta); }
+.pe-col a:hover { border-bottom-color:var(--tinta); }
 </style>
 <meta property="og:title" content="Victor Lage, Psicólogo">
 <meta property="og:description" content="Psicanálise lacaniana, com atendimento online. CRP 04/87455.">
 <meta property="og:image" content="img/abertura.jpg">
-<meta name="theme-color" content="#673C33">
+<meta name="theme-color" content="#FFFBF2">
 </head>
 <body>
 <header class="abre" id="inicio">
